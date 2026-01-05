@@ -4,22 +4,40 @@
 
 This is a **project index/portfolio** repository. It serves as a central directory linking to all independent project repositories.
 
-## Rules
+## Local Structure
 
-When creating a new project for the user:
+```
+after-work/                  ← This index repo (github.com/haosenwang1018/after-work)
+├── README.md                ← Project index table
+├── CLAUDE.md
+├── .gitignore
+├── project-a/               ← Separate git repo → github.com/haosenwang1018/project-a
+├── project-b/               ← Separate git repo → github.com/haosenwang1018/project-b
+└── ...
+```
 
-1. **Create an independent repository** under `haosenwang1018/` (not a subfolder here)
-2. **Update the README.md** in this repository to add the new project to the Projects table:
+Each subdirectory is an **independent git repository** with its own GitHub remote.
+
+## When Creating a New Project
+
+1. Create a subdirectory under `after-work/` (e.g., `after-work/new-project/`)
+2. Initialize git inside the subdirectory: `git init`
+3. Create a GitHub repository: `haosenwang1018/new-project`
+4. Link and push the subdirectory to its own GitHub repo
+5. **Update README.md** in this index repository:
 
 ```markdown
 | Project | Description | Status | Link |
 |---------|-------------|--------|------|
-| project-name | Brief description | Building | [Repo](https://github.com/haosenwang1018/project-name) |
+| new-project | Brief description | Building | [Repo](https://github.com/haosenwang1018/new-project) |
 ```
 
-3. **Status options:** `Idea`, `Building`, `Live`, `Paused`, `Archived`
+## Status Options
 
-## Do NOT
+`Idea` | `Building` | `Live` | `Paused` | `Archived`
 
-- Do not create project code inside this repository
-- This repo only contains the index (README.md) and this instruction file
+## Important
+
+- This repo only contains: README.md, CLAUDE.md, .gitignore
+- All project code lives in subdirectories with their own git repos
+- The .gitignore ensures subdirectories are not tracked by this index repo

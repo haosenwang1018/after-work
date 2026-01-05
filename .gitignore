@@ -1,0 +1,5 @@
+# Ignore all subdirectories (each project has its own git repo)
+/*
+!README.md
+!CLAUDE.md
+!.gitignore
