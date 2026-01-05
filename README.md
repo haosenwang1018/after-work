@@ -1,19 +1,29 @@
 # After Work
 
-A personal portfolio of side projects built outside of work hours.
-
-Every project here has the potential to generate revenue or be incubated into a company.
+> Side projects built outside of work hours. Each one has the potential to become a business.
 
 ---
-
-## Vision
-
-Continuously create valuable work during spare time. Each project is an experiment with real-world potential.
 
 ## Projects
 
-*Project list will be updated here*
+| Project | Description | Status | Link |
+|---------|-------------|--------|------|
+| *Coming soon* | — | — | — |
 
 ---
 
-> "Side projects can become main projects."
+## Philosophy
+
+- Build things that solve real problems
+- Ship fast, iterate often
+- Every project is an experiment with real-world potential
+
+---
+
+## Contact
+
+- GitHub: [@haosenwang1018](https://github.com/haosenwang1018)
+
+---
+
+*"Side projects can become main projects."*
